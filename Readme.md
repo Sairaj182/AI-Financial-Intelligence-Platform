@@ -10,6 +10,8 @@ An AI-powered stock analysis platform that combines:
 
 ## Tech Stack
 
+- Next.ts
+- Turborepo 
 - FastAPI
 - Python
 - YFinance
